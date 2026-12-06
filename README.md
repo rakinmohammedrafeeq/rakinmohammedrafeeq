@@ -211,6 +211,7 @@ Track expenses, set budgets, and get payment reminders — with Firebase-backed 
 </div>
 -->
 
+<!--
 ### What Keeps Me Going
 
 > A few words from people whose mindset, work and achievements I deeply admire.
@@ -230,6 +231,7 @@ Track expenses, set budgets, and get payment reminders — with Firebase-backed 
 <div align="center">
 <em>Think boldly. Stay curious. Build relentlessly. Embrace discomfort. Let your work speak.</em>
 </div>
+-->
 
 ---
 

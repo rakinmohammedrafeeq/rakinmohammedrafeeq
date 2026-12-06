@@ -192,9 +192,10 @@ Track expenses, set budgets, and get payment reminders — with Firebase-backed 
 
 </div>
 
+<!--
+
 ---
 
-<!--
 ### What Keeps Me Going
 > A few lines I actually keep coming back to on the long build nights.
 

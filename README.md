@@ -25,7 +25,7 @@
 
 ```yaml
 name: Rakin Mohammed Rafeeq
-role: Java Full-Stack Developer | AI/ML Enthusiast
+role: Full-Stack Developer | AI/ML Enthusiast
 education: B.E. Computer Science (AI/ML), RNS Institute of Technology, Bengaluru
 focus: [Java, Spring Boot, Spring Security, React, PostgreSQL, System Design]
 currently_seeking: Java Backend Developer roles — open to Full-Stack & AI/ML opportunities
